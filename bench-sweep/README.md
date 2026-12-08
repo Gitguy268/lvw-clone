@@ -17,6 +17,7 @@ Benchmarks for every model of mine on Hugging Face and GitHub that had no measur
 
 - MLX 8-bit and OpenVINO int8 builds stay close to BF16 in every language model family (mean KLD 0.0014 to 0.0076). The 4-bit builds lose much more (0.07 to 0.40); the GGUF dynamic Q4_K_M on the same text is better than MLX 4-bit in every family that has one.
 - The wiki-model MLX configs lacked a top-level `rope_theta`, so mlx-lm ran the wrong RoPE base (KLD 0.109 even at 8-bit). The config was fixed in both MLX repos.
-- The Ultimate-OCR MLX builds (BF16) are within 0.1 point of CER of PyTorch on the same rows.
+- I checked all 39 MLX repos for the same config problem. The 28 with a model config of their own were checked, and only the four minicpm-mermaid repos have no top-level `rope_theta`. They load through mlx-vlm, which reads the nested value (8-bit KLD 0.0014 to 0.0017), so they are fine. The other 11 are adapters, heads or tensor containers that use their base model's config.
+- The Ultimate-OCR MLX builds (BF16) are within about 0.1 point of CER of PyTorch on the same rows (largest gap 0.11, v3 on FUNSD).
 - No trained model exists only on GitHub: yue2-post and lvw-stt never produced weights, and the other model repos are already on Hugging Face.
 - Not measured: image quality of Lucas-Image-2.1-Turbo (building stable-diffusion.cpp was not permitted in this session), and image-to-3D quality of image3d-student (its checkpoint is a synthetic smoke test).
