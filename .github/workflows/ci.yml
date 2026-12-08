@@ -22,7 +22,7 @@ jobs:
         run: python -m compileall -q lvw_clone reuse_lite vendor
 
       - name: Install CPU PyTorch and the light dependencies
-        run: pip install --index-url https://download.pytorch.org/whl/cpu torch && pip install numpy scipy soundfile safetensors
+        run: pip install --index-url https://download.pytorch.org/whl/cpu torch && pip install numpy scipy soundfile safetensors einops pyyaml huggingface_hub
 
       - name: Self-test
         run: python -m lvw_clone.selftest
