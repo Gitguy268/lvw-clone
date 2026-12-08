@@ -36,6 +36,7 @@ Scorer: independent speaker verification (microsoft/wavlm-base-plus-sv), never M
 - [ ] formats: safetensors, GGUF (audio.cpp), MLX; parity vs CPU
 - [ ] webia branch from main, PR
 - [ ] publish GitHub Gitguy268/lvw-clone + HF Lucasgitguy-co/LvW-Clone(-GGUF,-MLX)
+- [x] PUBLISHED 2026-12-08: github.com/Gitguy268/lvw-clone, HF LvW-Clone / -GGUF / -MLX, webia PR #3
 - [ ] benchmark sweep (ledger: /Volumes/SDrive/lvw-clone/bench-sweep/ledger.json)
 
 ## 2026-12-08 findings and decisions
