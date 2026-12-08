@@ -1,0 +1,1292 @@
+{
+ "created": "2026-12-08",
+ "method": {
+  "lm-variant": "KL divergence vs the BF16 model on the repo's calibration/heldout.txt (32x512 tokens), same as the GGUF table; plus tokens/s on the M4",
+  "task-variant": "the base card's own metric on a small fixed subset, base vs variant on the same inputs; plus speed",
+  "base-missing": "a held-out task eval chosen per model, stated on the card",
+  "already-has-numbers-in-prose": "no rerun; only fix the regex false positive"
+ },
+ "items": [
+  {
+   "id": "Lucasgitguy-co/Unlimited-Vector",
+   "family": "Unlimited-Vector",
+   "pipeline": "image-to-text",
+   "status": "has-numbers",
+   "kind": "regex-miss",
+   "result": null,
+   "source": "numbers already in card prose"
+  },
+  {
+   "id": "Lucasgitguy-co/Unlimited-Vector-GGUF",
+   "family": "Unlimited-Vector",
+   "pipeline": "image-to-text",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Unlimited-Vector",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Unlimited-Vector-GGUF/commit/a193184f32c034fa3023d12a4f2189e6a64f782f",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/OCR-KEV-GGUF",
+   "family": "OCR-KEV",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/OCR-KEV",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/OCR-KEV-GGUF/commit/a62822394bfe79468495b70fa80fe2f9e739f33c",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-OpenVINO",
+   "family": "K2-Horizon-0.9B-System1",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v3-MLX",
+   "family": "Ultimate-OCR-v3",
+   "pipeline": "image-text-to-text",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Ultimate-OCR-v3",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v3-OpenVINO",
+   "family": "Ultimate-OCR-v3",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-GGUF",
+   "family": "K2-Horizon-4x0.9B-MoE-Cyber",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-OpenVINO",
+   "family": "K2-Horizon-4x0.9B-MoE-heretic",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/lfm3-vl-2b-heretic",
+   "family": "lfm3-vl-2b-heretic",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minimind-3v-moe-adapter",
+   "family": "minimind-3v-moe-adapter",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter",
+   "family": "minicpm-v-4-7-1b-mermaid-adapter",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit",
+   "family": "lfm3-vl-2b-heretic-mlx-4bit",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minimind-mermaid-run2",
+   "family": "minimind-mermaid-run2",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic",
+   "family": "minicpm-mermaid-heretic",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65",
+   "family": "minicpm-mermaid-heretic-trial65",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-gguf",
+   "family": "minicpm-mermaid-gguf",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-gguf",
+   "family": "minicpm-mermaid-heretic-gguf",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65-gguf",
+   "family": "minicpm-mermaid-heretic-trial65-gguf",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/lfm3-vl-2b-heretic-gguf",
+   "family": "lfm3-vl-2b-heretic-gguf",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
+   "family": "Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
+   "pipeline": "text-to-image",
+   "status": "todo",
+   "kind": "base-missing",
+   "result": null,
+   "source": "to check"
+  },
+  {
+   "id": "Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA",
+   "family": "Qwen3.5-2B-Mermaid",
+   "pipeline": "image-text-to-text",
+   "status": "done",
+   "kind": "harvest",
+   "result": null,
+   "ref": null,
+   "metric": "existing eval file",
+   "source": "evaluation.json in the repo",
+   "card": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA/commit/b4bc8a07e03b0401db51a2e1925232b8358c6bea",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/image3d-student",
+   "family": "image3d-student",
+   "pipeline": "image-to-3d",
+   "status": "todo",
+   "kind": "base-missing",
+   "result": null,
+   "source": "to check"
+  },
+  {
+   "id": "Lucasgitguy-co/forma3d-tiny",
+   "family": "forma3d-tiny",
+   "pipeline": "image-to-3d",
+   "status": "has-numbers",
+   "kind": "regex-miss",
+   "result": null,
+   "source": "numbers already in card prose"
+  },
+  {
+   "id": "Lucasgitguy-co/spot-snake-d1-3B-v0.1",
+   "family": "spot-snake-d1-3B-v0.1",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/spot-snake-d1-2B-v0.1",
+   "family": "spot-snake-d1-2B-v0.1",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/spot-snake-minimind-jev-v0.1",
+   "family": "spot-snake-minimind-jev-v0.1",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/forma3d-tiny-2",
+   "family": "forma3d-tiny-2",
+   "pipeline": "image-to-3d",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/spot-snake-laya-multilingual-v0.1",
+   "family": "spot-snake-laya-multilingual-v0.1",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Fleet-1",
+   "family": "Fleet-1",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/forma3d-tiny-3",
+   "family": "forma3d-tiny-3",
+   "pipeline": "image-to-3d",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA",
+   "family": "Xiaomi-OCR-0-CORD",
+   "pipeline": null,
+   "status": "done",
+   "kind": "harvest",
+   "result": null,
+   "ref": null,
+   "metric": "existing eval file",
+   "source": "baseline.json/quantized-baseline.json/finetuned.json in the repo",
+   "card": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/commit/2b0b8198609378e5e39da365638124a320333d68",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/forma3d-tiny-4",
+   "family": "forma3d-tiny-4",
+   "pipeline": "image-to-3d",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
+   "family": "K2-Horizon-0.9B-System1",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-4bit",
+   "family": "K2-Horizon-0.9B-System1",
+   "pipeline": "text-generation",
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-8bit",
+   "family": "K2-Horizon-0.9B-System1",
+   "pipeline": "text-generation",
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-GGUF",
+   "family": "K2-Horizon-0.9B-System1",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
+   "family": "K2-Horizon-4x0.9B-MoE-heretic",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-GGUF",
+   "family": "K2-Horizon-4x0.9B-MoE-heretic",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Fleet-2",
+   "family": "Fleet-2",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model-tiny",
+   "family": "wiki-model-tiny",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model",
+   "family": "wiki-model",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model-GGUF",
+   "family": "wiki-model",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model-tiny-GGUF",
+   "family": "wiki-model-tiny",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minimind-mermaid-run2-GGUF",
+   "family": "minimind-mermaid-run2",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter-GGUF",
+   "family": "minicpm-v-4-7-1b-mermaid-adapter",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Qwen3.5-2B-Mermaid-LoRA-GGUF",
+   "family": "Qwen3.5-2B-Mermaid-LoRA",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Xiaomi-OCR-0-CORD-LoRA-GGUF",
+   "family": "Xiaomi-OCR-0-CORD-LoRA",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Fleet-Clean-0.36B",
+   "family": "Fleet-Clean-0.36B",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Dictate-1.5B",
+   "family": "LvW-Dictate-1.5B",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Fleet-Clean-0.36B-GGUF",
+   "family": "Fleet-Clean-0.36B",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Dictate-1.5B-GGUF",
+   "family": "LvW-Dictate-1.5B",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Xiaomi-OCR-0-Mirage",
+   "family": "Xiaomi-OCR-0-Mirage",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Xiaomi-OCR-0-Mirage-MLX",
+   "family": "Xiaomi-OCR-0-Mirage",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Xiaomi-OCR-0-Mirage-GGUF",
+   "family": "Xiaomi-OCR-0-Mirage",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
+   "family": "LvW-Ming-TTS-0.5B",
+   "pipeline": "text-to-speech",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-bf16",
+   "family": "LvW-Ming-TTS-0.5B",
+   "pipeline": "text-to-speech",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-8bit",
+   "family": "LvW-Ming-TTS-0.5B",
+   "pipeline": "text-to-speech",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-4bit",
+   "family": "LvW-Ming-TTS-0.5B",
+   "pipeline": "text-to-speech",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-GGUF",
+   "family": "LvW-Ming-TTS-0.5B",
+   "pipeline": "text-to-speech",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-web",
+   "family": "LvW-Ming-TTS-0.5B",
+   "pipeline": "text-to-speech",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "family": "MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": "regex-miss",
+   "result": null,
+   "source": "numbers already in card prose"
+  },
+  {
+   "id": "Lucasgitguy-co/RE-USE-Lite",
+   "family": "RE-USE-Lite",
+   "pipeline": "audio-to-audio",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/RE-USE-Lite-MLX",
+   "family": "RE-USE-Lite",
+   "pipeline": "audio-to-audio",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/RE-USE-Lite-GGUF",
+   "family": "RE-USE-Lite",
+   "pipeline": "audio-to-audio",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit",
+   "family": "MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "pipeline": "text-generation",
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-GGUF",
+   "family": "MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01",
+   "family": "Qwen3.5-2B-Pi-Arete-36124c01",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": "regex-miss",
+   "result": null,
+   "source": "numbers already in card prose"
+  },
+  {
+   "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-MLX-4bit",
+   "family": "Qwen3.5-2B-Pi-Arete-36124c01",
+   "pipeline": "text-generation",
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-GGUF",
+   "family": "Qwen3.5-2B-Pi-Arete-36124c01",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Turbo-Kev-Dictate-1.4B",
+   "family": "Turbo-Kev-Dictate-1.4B",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Turbo-Kev-Dictate-1.4B-GGUF",
+   "family": "Turbo-Kev-Dictate-1.4B",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber",
+   "family": "K2-Horizon-4x0.9B-MoE-Cyber",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-MLX-8bit",
+   "family": "K2-Horizon-4x0.9B-MoE-Cyber",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-MLX-4bit",
+   "family": "K2-Horizon-4x0.9B-MoE-Cyber",
+   "pipeline": "text-generation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/ClassyImg-GGUF",
+   "family": "ClassyImg",
+   "pipeline": "zero-shot-image-classification",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/ClassyImg",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/ClassyImg-GGUF/commit/e68f4094f616199519ea8d3d4f4d7d895786e3a6",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/ClassyImg-MLX",
+   "family": "ClassyImg",
+   "pipeline": "zero-shot-image-classification",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/ClassyImg",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/ClassyImg-MLX/commit/7b1ca11f40e1b14e1c1d2ee13cbd40dce44e5d27",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/ClassyImg",
+   "family": "ClassyImg",
+   "pipeline": "zero-shot-image-classification",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Fly-Kev-System-One-GGUF",
+   "family": "Fly-Kev-System-One",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Fly-Kev-System-One",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Fly-Kev-System-One-GGUF/commit/6d57db15889993813379c28fa7af7451ffaa1861",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Fly-Kev-System-One-MLX",
+   "family": "Fly-Kev-System-One",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Fly-Kev-System-One",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Fly-Kev-System-One-MLX/commit/c8f9c20caaa3a0d6519f7f3c9f3934a473802f60",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Fly-Kev-System-One",
+   "family": "Fly-Kev-System-One",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": "regex-miss",
+   "result": null,
+   "source": "numbers already in card prose"
+  },
+  {
+   "id": "Lucasgitguy-co/Kev-Improved-0.8B-GGUF",
+   "family": "Kev-Improved-0.8B",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Kev-Improved-0.8B",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Kev-Improved-0.8B-GGUF/commit/db4b2ca719b66a2d8e537adf86776542836fa138",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Kev-Improved-0.8B-MLX",
+   "family": "Kev-Improved-0.8B",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Kev-Improved-0.8B",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Kev-Improved-0.8B-MLX/commit/c41d01401df95717e5c0e7f4ee56f99269baf1e5",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Kev-Improved-0.8B",
+   "family": "Kev-Improved-0.8B",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Layars-1-GGUF",
+   "family": "Layars-1",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Layars-1",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Layars-1-GGUF/commit/657c4c1469deee3e161c18a5206c6bb302c4b376",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Layars-1-MLX",
+   "family": "Layars-1",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Layars-1",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Layars-1-MLX/commit/185213f532891de01968fce25a86ae86c33952ea",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Layars-1",
+   "family": "Layars-1",
+   "pipeline": null,
+   "status": "done",
+   "kind": "harvest",
+   "result": null,
+   "ref": null,
+   "metric": "existing eval file",
+   "source": "runs/decoder-pilot-01/metrics.json in the repo",
+   "card": "https://huggingface.co/Lucasgitguy-co/Layars-1/commit/fafaeb8c4187b1a213b9ce8ef128d6e5aa2f94be",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/OCR-KEV-MLX",
+   "family": "OCR-KEV",
+   "pipeline": null,
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/OCR-KEV",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/OCR-KEV-MLX/commit/af4aa1a01acea98138de9bea858d9d7fa7f6bebf",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/OCR-KEV",
+   "family": "OCR-KEV",
+   "pipeline": null,
+   "status": "has-numbers",
+   "kind": "regex-miss",
+   "result": null,
+   "source": "numbers already in card prose"
+  },
+  {
+   "id": "Lucasgitguy-co/Photo-Layer-1-GGUF",
+   "family": "Photo-Layer-1",
+   "pipeline": "image-segmentation",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Photo-Layer-1",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Photo-Layer-1-GGUF/commit/294e0555872195af7edf01cc13090bc993a668c2",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Photo-Layer-1-MLX",
+   "family": "Photo-Layer-1",
+   "pipeline": "image-segmentation",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Photo-Layer-1",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Photo-Layer-1-MLX/commit/ffd6185230aa3a32b4b29aab659d04529ba2b802",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Photo-Layer-1",
+   "family": "Photo-Layer-1",
+   "pipeline": "image-segmentation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Photo-Layer-2-GGUF",
+   "family": "Photo-Layer-2",
+   "pipeline": "image-segmentation",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Photo-Layer-2",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Photo-Layer-2-GGUF/commit/7547b4fceda2a9890dc629e7d9d692c49b07f835",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Photo-Layer-2-MLX",
+   "family": "Photo-Layer-2",
+   "pipeline": "image-segmentation",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Photo-Layer-2",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Photo-Layer-2-MLX/commit/b179023741a92fbfb32409ffc5d576006818e0f1",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Photo-Layer-2",
+   "family": "Photo-Layer-2",
+   "pipeline": "image-segmentation",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/RE-USE-Lite-Inworld-GGUF",
+   "family": "RE-USE-Lite-Inworld",
+   "pipeline": "audio-to-audio",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/RE-USE-Lite-Inworld",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/RE-USE-Lite-Inworld-MLX",
+   "family": "RE-USE-Lite-Inworld",
+   "pipeline": "audio-to-audio",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/RE-USE-Lite-Inworld",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/RE-USE-Lite-Inworld",
+   "family": "RE-USE-Lite-Inworld",
+   "pipeline": "audio-to-audio",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.1-GGUF",
+   "family": "Rumble-2.1",
+   "pipeline": "automatic-speech-recognition",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Rumble-2.1",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Rumble-2.1-GGUF/commit/db984d52fe0c39b11c0ec7503d0d1ddb615ec4ca",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.1-MLX",
+   "family": "Rumble-2.1",
+   "pipeline": "automatic-speech-recognition",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Rumble-2.1",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Rumble-2.1-MLX/commit/4b925eafbe77e19a89d99a86aef9ff7674319d34",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.1",
+   "family": "Rumble-2.1",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v2-GGUF",
+   "family": "Ultimate-OCR-v2",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v2-MLX",
+   "family": "Ultimate-OCR-v2",
+   "pipeline": "image-text-to-text",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Ultimate-OCR-v2",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v2",
+   "family": "Ultimate-OCR-v2",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Unlimited-Vector-MLX",
+   "family": "Unlimited-Vector",
+   "pipeline": "image-to-text",
+   "status": "done",
+   "kind": "container",
+   "result": null,
+   "ref": "Lucasgitguy-co/Unlimited-Vector",
+   "metric": "tensor-for-tensor SHA-256 against the base checkpoint; base scores then apply",
+   "source": "results/containers.jsonl",
+   "card": "https://huggingface.co/Lucasgitguy-co/Unlimited-Vector-MLX/commit/c48e4196576e497a2e946053720789c26dd8b176",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model-MLX-4bit",
+   "family": "wiki-model",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/wiki-model",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model-MLX-8bit",
+   "family": "wiki-model",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/wiki-model",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/wiki-model-OpenVINO",
+   "family": "wiki-model",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/wiki-model",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Dictate-1.5B-MLX-4bit",
+   "family": "LvW-Dictate-1.5B",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Dictate-1.5B",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Dictate-1.5B-MLX-8bit",
+   "family": "LvW-Dictate-1.5B",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Dictate-1.5B",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-Dictate-1.5B-OpenVINO",
+   "family": "LvW-Dictate-1.5B",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/LvW-Dictate-1.5B",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-MLX-4bit",
+   "family": "K2-Horizon-4x0.9B-MoE-heretic",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-MLX-8bit",
+   "family": "K2-Horizon-4x0.9B-MoE-heretic",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO",
+   "family": "K2-Horizon-4x0.9B-MoE-Cyber",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-OpenVINO",
+   "family": "MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v3",
+   "family": "Ultimate-OCR-v3",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-v3-GGUF",
+   "family": "Ultimate-OCR-v3",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-OpenVINO",
+   "family": "Qwen3.5-2B-Pi-Arete-36124c01",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-MLX-4bit",
+   "family": "minicpm-mermaid-heretic",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/minicpm-mermaid-heretic",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-MLX-8bit",
+   "family": "minicpm-mermaid-heretic",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/minicpm-mermaid-heretic",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65-MLX-4bit",
+   "family": "minicpm-mermaid-heretic-trial65",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65-MLX-8bit",
+   "family": "minicpm-mermaid-heretic-trial65",
+   "pipeline": null,
+   "status": "todo",
+   "kind": "lm-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65",
+   "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Unlimited-Vector-ONNX",
+   "family": "Unlimited-Vector-ONNX",
+   "pipeline": "image-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4",
+   "family": "Ultimate-OCR-4",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-GGUF",
+   "family": "Ultimate-OCR-4",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-MLX",
+   "family": "Ultimate-OCR-4",
+   "pipeline": "image-text-to-text",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Ultimate-OCR-4",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-OpenVINO",
+   "family": "Ultimate-OCR-4",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect",
+   "family": "Ultimate-OCR-4-Autocorrect",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-GGUF",
+   "family": "Ultimate-OCR-4-Autocorrect",
+   "pipeline": "image-text-to-text",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-MLX",
+   "family": "Ultimate-OCR-4-Autocorrect",
+   "pipeline": "image-text-to-text",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect",
+   "metric": "base card's metric on a fixed subset",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO",
+   "family": "Ultimate-OCR-4-Autocorrect",
+   "pipeline": "image-text-to-text",
+   "status": "todo",
+   "kind": "task-variant",
+   "result": null,
+   "ref": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect",
+   "metric": "int8 folder unscored on the card: score it like int4",
+   "source": "to run"
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.2",
+   "family": "Rumble-2.2",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.2-GGUF",
+   "family": "Rumble-2.2",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.2-ONNX",
+   "family": "Rumble-2.2-ONNX",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  },
+  {
+   "id": "Lucasgitguy-co/Rumble-2.2-OpenVINO",
+   "family": "Rumble-2.2",
+   "pipeline": "automatic-speech-recognition",
+   "status": "has-numbers",
+   "kind": null,
+   "result": null
+  }
+ ]
+}

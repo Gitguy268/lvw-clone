@@ -11,7 +11,11 @@ evalset/
 runs/
 logs/
 out/
-bench-sweep/
+bench-sweep/cards/
+bench-sweep/work/
+bench-sweep/logs/
+bench-sweep/logs-*.err
+bench-sweep/*.tmp
 results/**/*.wav
 *.safetensors
 *.pt
@@ -19,3 +23,4 @@ results/**/*.wav
 *.f32
 *.parquet
 release/samples/
+bench-sweep/gh-repos.json
