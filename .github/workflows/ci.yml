@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Python compiles
+        run: python -m compileall -q lvw_clone reuse_lite vendor
+
+      - name: Install CPU PyTorch and the light dependencies
+        run: pip install --index-url https://download.pytorch.org/whl/cpu torch && pip install numpy scipy soundfile safetensors
+
+      - name: Self-test
+        run: python -m lvw_clone.selftest

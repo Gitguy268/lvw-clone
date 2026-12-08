@@ -1,0 +1,15 @@
+torch>=2.4
+torchaudio
+safetensors
+soundfile
+numpy
+scipy
+einops
+pyyaml
+pyarrow
+huggingface_hub
+transformers
+mlx-whisper; sys_platform == "darwin"
+speechmos
+librosa
+onnxruntime

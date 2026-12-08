@@ -1,0 +1,40 @@
+{
+ "what": "G4: LvW-Clone cleaner (GGUF f16, audio.cpp WebAssembly + WebGPU, webia's vendored worker) then ZONOS3-Mini web engine (Zyphra/ZONOS3-Mini@2921b882 web/, speaker_mode embedding) in headless Chromium (Playwright, --enable-unsafe-webgpu --use-angle=metal) on an Apple M4, served by webia-serve (COOP/COEP on, crossOriginIsolated true). 2026-12-08.",
+ "zonos_init_s_first_download": 42.0,
+ "items": [
+  {
+   "id": "1089_134691_000035_000002",
+   "cleaner_ms": 2575,
+   "clone_ms": 837,
+   "sim_clone_browser": 0.9379,
+   "sim_clone_mlx": 0.9756,
+   "cleaner_vs_torch_sdr_db": 32.2
+  },
+  {
+   "id": "1089_134691_000052_000000",
+   "cleaner_ms": 4396,
+   "clone_ms": 2266,
+   "sim_clone_browser": 0.9319,
+   "sim_clone_mlx": 0.9552,
+   "cleaner_vs_torch_sdr_db": 28.1
+  },
+  {
+   "id": "1188_133604_000042_000001",
+   "cleaner_ms": 1283,
+   "clone_ms": 805,
+   "sim_clone_browser": 0.9506,
+   "sim_clone_mlx": 0.9679,
+   "cleaner_vs_torch_sdr_db": 45.7
+  },
+  {
+   "id": "1188_133604_000061_000006",
+   "cleaner_ms": 2230,
+   "clone_ms": 507,
+   "sim_clone_browser": 0.9236,
+   "sim_clone_mlx": 0.9629,
+   "cleaner_vs_torch_sdr_db": 33.3
+  }
+ ],
+ "note": "The torch reference cleaned clips over 4 s in overlapping 4 s windows and the browser cleaned them whole, so SDR is lower on long clips. The browser and MLX engines sample differently; 4 clips are too few to compare their similarity.",
+ "G4_runs_in_chromium_webgpu": true
+}
