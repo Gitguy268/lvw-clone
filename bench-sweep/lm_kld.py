@@ -63,7 +63,11 @@ if mode == "ref":
     ch, bos = chunks_from(repo)
     np.save(f"{work}/chunks.npy", ch)
     dev = "mps" if torch.backends.mps.is_available() else "cpu"
-    m = AutoModelForCausalLM.from_pretrained(repo, dtype=torch.bfloat16, trust_remote_code=True).to(dev).eval()
+    try:
+        m = AutoModelForCausalLM.from_pretrained(repo, dtype=torch.bfloat16, trust_remote_code=True).to(dev).eval()
+    except (ValueError, KeyError):  # vision-language models: text-only through the full model
+        from transformers import AutoModelForImageTextToText
+        m = AutoModelForImageTextToText.from_pretrained(repo, dtype=torch.bfloat16, trust_remote_code=True).to(dev).eval()
     for i, c in enumerate(ch):
         with torch.no_grad():
             lg = m(torch.from_numpy(c)[None].to(dev)).logits[0].float().cpu().numpy()
@@ -79,8 +83,24 @@ elif mode == "mlx":
     import mlx.core as mx
     from mlx_lm import load, generate
     from huggingface_hub import HfApi
-    m, tk = load(repo, tokenizer_config={"trust_remote_code": True}, trust_remote_code=True)
-    fn = lambda c: np.array(m(mx.array(c[None]))[0].astype(mx.float32))
+    try:
+        m, tk = load(repo, tokenizer_config={"trust_remote_code": True}, trust_remote_code=True)
+        fn = lambda c: np.array(m(mx.array(c[None]))[0].astype(mx.float32))
+    except Exception as e:  # vision-language models: mlx-vlm, text only through the language model
+        print("mlx-lm could not load it, using mlx-vlm:", repr(e)[:200], file=sys.stderr)
+        from mlx_vlm import load as vload, generate as vgen
+        vm, proc = vload(repo, trust_remote_code=True)
+        def fn(c):
+            out = vm.language_model(mx.array(c[None]))
+            lg = out.logits if hasattr(out, "logits") else out
+            return np.array(lg[0].astype(mx.float32))
+        info = compare(fn, {"variant": repo, "commit": HfApi().model_info(repo).sha, "runtime": "mlx-vlm (text only)"})
+        tok = proc.tokenizer if hasattr(proc, "tokenizer") else proc
+        prompt = "The sky is blue because"
+        vgen(vm, proc, prompt, max_tokens=8, verbose=False)
+        t0 = time.time(); r = vgen(vm, proc, prompt, max_tokens=128, verbose=False); dt = time.time() - t0
+        info["tok_s"] = round(getattr(r, "generation_tps", None) or len(tok.encode(r.text if hasattr(r, "text") else r)) / dt, 1)
+        print(json.dumps(info)); sys.exit()
     info = compare(fn, {"variant": repo, "commit": None if os.path.isdir(repo) else HfApi().model_info(repo).sha, "runtime": "mlx-lm"})
     prompt = tk.apply_chat_template([{"role": "user", "content": "Explain in a few sentences why the sky is blue."}], add_generation_prompt=True, tokenize=False) if tk.chat_template else "The sky is blue because"
     generate(m, tk, prompt=prompt, max_tokens=8)

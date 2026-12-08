@@ -46,12 +46,14 @@
    "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-OpenVINO",
    "family": "K2-Horizon-0.9B-System1",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-0.9B-System1-OpenVINO/commit/c2f502ae6e58ead0550d69175154afe09848f630",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Ultimate-OCR-v3-MLX",
@@ -84,12 +86,14 @@
    "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-OpenVINO",
    "family": "K2-Horizon-4x0.9B-MoE-heretic",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-OpenVINO/commit/bca847d0316fd4046df5a4a15b47aab31e5e8949",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/lfm3-vl-2b-heretic",
@@ -183,10 +187,12 @@
    "id": "Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
    "family": "Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
    "pipeline": "text-to-image",
-   "status": "todo",
+   "status": "done",
    "kind": "base-missing",
    "result": null,
-   "source": "to check"
+   "source": "to check",
+   "card": "https://huggingface.co/Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder/commit/6c11400bd66f94d84142baa9bd7fc874fcd687ff",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA",
@@ -205,10 +211,12 @@
    "id": "Lucasgitguy-co/image3d-student",
    "family": "image3d-student",
    "pipeline": "image-to-3d",
-   "status": "todo",
+   "status": "done",
    "kind": "base-missing",
    "result": null,
-   "source": "to check"
+   "source": "to check",
+   "card": "https://huggingface.co/Lucasgitguy-co/image3d-student/commit/782c3feadcf046a51a62de2465d9412a49f6cf2b",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/forma3d-tiny",
@@ -308,23 +316,27 @@
    "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-4bit",
    "family": "K2-Horizon-0.9B-System1",
    "pipeline": "text-generation",
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-4bit/commit/342f301cb91e342fde79be770b87b401ca696888",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-8bit",
    "family": "K2-Horizon-0.9B-System1",
    "pipeline": "text-generation",
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-0.9B-System1",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-8bit/commit/9192ddcf996c32fdc8291ad437085ac8ab3c249c",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/K2-Horizon-0.9B-System1-GGUF",
@@ -490,34 +502,34 @@
    "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-bf16",
    "family": "LvW-Ming-TTS-0.5B",
    "pipeline": "text-to-speech",
-   "status": "todo",
-   "kind": "task-variant",
+   "status": "has-numbers",
+   "kind": "regex-miss",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "format check (30 held-out en/zh sentences) already on the card"
   },
   {
    "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-8bit",
    "family": "LvW-Ming-TTS-0.5B",
    "pipeline": "text-to-speech",
-   "status": "todo",
-   "kind": "task-variant",
+   "status": "has-numbers",
+   "kind": "regex-miss",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "format check (30 held-out en/zh sentences) already on the card"
   },
   {
    "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-4bit",
    "family": "LvW-Ming-TTS-0.5B",
    "pipeline": "text-to-speech",
-   "status": "todo",
-   "kind": "task-variant",
+   "status": "has-numbers",
+   "kind": "regex-miss",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "format check (30 held-out en/zh sentences) already on the card"
   },
   {
    "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-GGUF",
@@ -531,12 +543,12 @@
    "id": "Lucasgitguy-co/LvW-Ming-TTS-0.5B-web",
    "family": "LvW-Ming-TTS-0.5B",
    "pipeline": "text-to-speech",
-   "status": "todo",
-   "kind": "task-variant",
+   "status": "has-numbers",
+   "kind": "regex-miss",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Ming-TTS-0.5B",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "format check (30 held-out en/zh sentences) already on the card"
   },
   {
    "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc",
@@ -575,12 +587,14 @@
    "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit",
    "family": "MiniCPM5-2B-Pi-Arete-f04bd1bc",
    "pipeline": "text-generation",
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit/commit/dfc472fad6c9823a478a88155cd8df02b7db7d68",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-GGUF",
@@ -603,12 +617,14 @@
    "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-MLX-4bit",
    "family": "Qwen3.5-2B-Pi-Arete-36124c01",
    "pipeline": "text-generation",
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-MLX-4bit/commit/a3d625e1b900b14ea9ca5ac96ef4ab36ccdbff46",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-GGUF",
@@ -894,23 +910,27 @@
    "id": "Lucasgitguy-co/RE-USE-Lite-Inworld-GGUF",
    "family": "RE-USE-Lite-Inworld",
    "pipeline": "audio-to-audio",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/RE-USE-Lite-Inworld",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "results/reuse-inworld-formats.json",
+   "card": "https://huggingface.co/Lucasgitguy-co/RE-USE-Lite-Inworld-GGUF/commit/cf9e3b24af0b0bfb40e058f55b0dffff7512652b",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/RE-USE-Lite-Inworld-MLX",
    "family": "RE-USE-Lite-Inworld",
    "pipeline": "audio-to-audio",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/RE-USE-Lite-Inworld",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "results/reuse-inworld-formats.json",
+   "card": "https://huggingface.co/Lucasgitguy-co/RE-USE-Lite-Inworld-MLX/commit/c55eb19db17e8631d7027fc562ee4b09dcf60ea6",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/RE-USE-Lite-Inworld",
@@ -998,111 +1018,131 @@
    "id": "Lucasgitguy-co/wiki-model-MLX-4bit",
    "family": "wiki-model",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/wiki-model",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/wiki-model-MLX-4bit/commit/259909fd094f156080d1f400c00ac85c6eb914bb",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/wiki-model-MLX-8bit",
    "family": "wiki-model",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/wiki-model",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/wiki-model-MLX-8bit/commit/2030ca36fc407b997bb32e22ded64348c2d59d31",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/wiki-model-OpenVINO",
    "family": "wiki-model",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/wiki-model",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/wiki-model-OpenVINO/commit/03a16bc8450972d8dec009b51bafaca7dda186bc",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/LvW-Dictate-1.5B-MLX-4bit",
    "family": "LvW-Dictate-1.5B",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Dictate-1.5B",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/LvW-Dictate-1.5B-MLX-4bit/commit/d7e5844fedcdbc12cca4970d101a2a808b227fb4",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/LvW-Dictate-1.5B-MLX-8bit",
    "family": "LvW-Dictate-1.5B",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Dictate-1.5B",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/LvW-Dictate-1.5B-MLX-8bit/commit/b71c49726f86f287e9334cfd44eb8258e47c2f57",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/LvW-Dictate-1.5B-OpenVINO",
    "family": "LvW-Dictate-1.5B",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/LvW-Dictate-1.5B",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/LvW-Dictate-1.5B-OpenVINO/commit/b95a780fb04a6649532809d9b57c22dc6d2e2ab0",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-MLX-4bit",
    "family": "K2-Horizon-4x0.9B-MoE-heretic",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-MLX-4bit/commit/5bd2e9d0427d9693bedcbef13131bbfca5947ff8",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-MLX-8bit",
    "family": "K2-Horizon-4x0.9B-MoE-heretic",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-MLX-8bit/commit/5932f507ad68612e89fc4ead70878eeb4d202039",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO",
    "family": "K2-Horizon-4x0.9B-MoE-Cyber",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO/commit/84cb720489114d1a297c45baddcf3ff5a2213816",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-OpenVINO",
    "family": "MiniCPM5-2B-Pi-Arete-f04bd1bc",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-OpenVINO/commit/a71d1cd52b07bfaebc11b46e0bf59f00c35c1367",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Ultimate-OCR-v3",
@@ -1124,56 +1164,66 @@
    "id": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-OpenVINO",
    "family": "Qwen3.5-2B-Pi-Arete-36124c01",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-OpenVINO/commit/36e591bbc8f4cd1216210674ff0c8e9e5c63a10d",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/minicpm-mermaid-heretic-MLX-4bit",
    "family": "minicpm-mermaid-heretic",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/minicpm-mermaid-heretic",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-MLX-4bit/commit/8c1f643421085b9822801c1ebbe7da45e2e8d341",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/minicpm-mermaid-heretic-MLX-8bit",
    "family": "minicpm-mermaid-heretic",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/minicpm-mermaid-heretic",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-MLX-8bit/commit/c4feb75e4cc430c5cd4f4e19654ef7794f29e240",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65-MLX-4bit",
    "family": "minicpm-mermaid-heretic-trial65",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-trial65-MLX-4bit/commit/4806b0c667eef74d7f8c8c68061b6cefa4d93902",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65-MLX-8bit",
    "family": "minicpm-mermaid-heretic-trial65",
    "pipeline": null,
-   "status": "todo",
+   "status": "done",
    "kind": "lm-variant",
    "result": null,
    "ref": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65",
    "metric": "KLD vs BF16 + same-top-1 on calibration/heldout.txt, llama-perplexity style (512 ctx, 2nd half scored); tok/s",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-trial65-MLX-8bit/commit/cca92d92cf54855ec06e6d37e8a2567585157097",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Unlimited-Vector-ONNX",
@@ -1288,5 +1338,36 @@
    "kind": null,
    "result": null
   }
- ]
+ ],
+ "github": {
+  "checked": "2026-12-08: 110 repos (gh-repos.json, not published: it lists 2 private repos); repos whose name or description points at a model",
+  "on_hf_already": [
+   "ultimate-ocr-v4 (Ultimate-OCR-4)",
+   "ultimate-ocr-v3",
+   "ultimate-ocr-v2",
+   "unlimited-vector",
+   "rumble-2.1",
+   "re-use-lite-inworld",
+   "ocr-kev",
+   "kev-improved",
+   "photo-layer-model (Photo-Layer-1)",
+   "spot-snake",
+   "lvw-clone"
+  ],
+  "not_trained": {
+   "yue2-post": "KTO data generation stopped at 19/192 clips; no adapter trained (PROGRESS.md)",
+   "lvw-stt": "post-training paused, en-nl profile never run (no weights)"
+  },
+  "tools_not_models": [
+   "usb-llms",
+   "LvW-harness",
+   "webia",
+   "omni.cpp",
+   "lvw-calibrate",
+   "LvW-bench",
+   "huggingface-models",
+   "e2e-suite"
+  ],
+  "result": "no trained model exists only on GitHub, so nothing GitHub-only to benchmark"
+ }
 }

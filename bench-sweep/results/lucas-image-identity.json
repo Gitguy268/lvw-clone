@@ -1,0 +1,17 @@
+[
+ {
+  "file": "qwen-image-2.1-turbo-Q2_K.gguf",
+  "upstream": "unsloth/Qwen-Image-2.1-Turbo-GGUF@5d1f9f7",
+  "identical": true
+ },
+ {
+  "file": "Sakura-TextEncoder-Qwen3VL-8B-Uncensored-4bit-4.68GiB.gguf",
+  "upstream": "webmp3/Sakura-Qwen-Image-2.1-Turbo-Uncensored-GGUF@accbcad",
+  "identical": true
+ },
+ {
+  "file": "qwen_image_2.1_vae_bf16.safetensors",
+  "upstream": "webmp3/Sakura-Qwen-Image-2.1-Turbo-Uncensored-GGUF@accbcad",
+  "identical": true
+ }
+]

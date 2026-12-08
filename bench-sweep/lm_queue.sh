@@ -26,4 +26,6 @@ fam MiniCPM5-2B-Pi-Arete-f04bd1bc mlx:MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit ov:
 fam Qwen3.5-2B-Pi-Arete-36124c01 mlx:Qwen3.5-2B-Pi-Arete-36124c01-MLX-4bit ov:Qwen3.5-2B-Pi-Arete-36124c01-OpenVINO:int8 ov:Qwen3.5-2B-Pi-Arete-36124c01-OpenVINO:int4
 fam K2-Horizon-4x0.9B-MoE-heretic mlx:K2-Horizon-4x0.9B-MoE-heretic-MLX-8bit mlx:K2-Horizon-4x0.9B-MoE-heretic-MLX-4bit ov:K2-Horizon-4x0.9B-MoE-heretic-OpenVINO:int8 ov:K2-Horizon-4x0.9B-MoE-heretic-OpenVINO:int4
 fam K2-Horizon-4x0.9B-MoE-Cyber ov:K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO:int8 ov:K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO:int4
+fam minicpm-mermaid-heretic mlx:minicpm-mermaid-heretic-MLX-8bit mlx:minicpm-mermaid-heretic-MLX-4bit
+fam minicpm-mermaid-heretic-trial65 mlx:minicpm-mermaid-heretic-trial65-MLX-8bit mlx:minicpm-mermaid-heretic-trial65-MLX-4bit
 echo "$(date +%T) queue done"
