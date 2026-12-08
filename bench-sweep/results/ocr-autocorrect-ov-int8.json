@@ -1,0 +1,30 @@
+{
+  "bf16": {
+    "gnhk_blocks_100": {
+      "units": 100,
+      "chrf": 84.9835899451963
+    },
+    "funsd_test_200": {
+      "fields": 200,
+      "characters": 2721,
+      "edits": 91,
+      "cer": 0.033443586916574786,
+      "exact_match": 0.765
+    }
+  },
+  "int8": {
+    "gnhk_blocks_100": {
+      "units": 100,
+      "chrf": 84.39150159602661,
+      "seconds": 782
+    },
+    "funsd_test_200": {
+      "fields": 200,
+      "characters": 2721,
+      "edits": 87,
+      "cer": 0.03197353914002205,
+      "exact_match": 0.78,
+      "seconds": 180
+    }
+  }
+}

@@ -37,7 +37,7 @@ Scorer: independent speaker verification (microsoft/wavlm-base-plus-sv), never M
 - [ ] webia branch from main, PR
 - [ ] publish GitHub Gitguy268/lvw-clone + HF Lucasgitguy-co/LvW-Clone(-GGUF,-MLX)
 - [x] PUBLISHED 2026-12-08: github.com/Gitguy268/lvw-clone, HF LvW-Clone / -GGUF / -MLX, webia PR #3
-- [ ] benchmark sweep (ledger: /Volumes/SDrive/lvw-clone/bench-sweep/ledger.json)
+- [x] benchmark sweep 2026-12-08 (ledger: bench-sweep/ledger.json; summary in bench-sweep/README.md). All todo items got a `## Benchmark` card section or were found to already have numbers. Lucas-Image quality not measured (sd.cpp build denied); wiki-model MLX rope_theta config fixed on HF.
 
 ## 2026-12-08 findings and decisions
 - r1 (SPK 0.5, lr 3e-5) STOPPED at step 750 (val spk 0.317→0.283, raw noisy 0.274; would not cross by 3000). r1@750 = runs/r1/best, not a finished model.

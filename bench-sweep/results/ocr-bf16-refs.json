@@ -1,0 +1,34 @@
+{
+ "ultimate-ocr-v3": {
+  "iam_200": {
+   "fields": 200,
+   "characters": 8287,
+   "edits": 344,
+   "cer": 0.04151080004826837,
+   "exact_match": 0.42
+  },
+  "funsd_test_200": {
+   "fields": 200,
+   "characters": 2721,
+   "edits": 101,
+   "cer": 0.03711870635795663,
+   "exact_match": 0.74
+  }
+ },
+ "ultimate-ocr-4": {
+  "iam_200": {
+   "fields": 200,
+   "characters": 8287,
+   "edits": 247,
+   "cer": 0.029805719802099673,
+   "exact_match": 0.605
+  },
+  "funsd_test_200": {
+   "fields": 200,
+   "characters": 2721,
+   "edits": 95,
+   "cer": 0.03491363469312753,
+   "exact_match": 0.765
+  }
+ }
+}

@@ -59,12 +59,14 @@
    "id": "Lucasgitguy-co/Ultimate-OCR-v3-MLX",
    "family": "Ultimate-OCR-v3",
    "pipeline": "image-text-to-text",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Ultimate-OCR-v3",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-v3-MLX/commit/986bd70e9bd5a2392d72ad3408a283af626f30bd",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Ultimate-OCR-v3-OpenVINO",
@@ -986,12 +988,14 @@
    "id": "Lucasgitguy-co/Ultimate-OCR-v2-MLX",
    "family": "Ultimate-OCR-v2",
    "pipeline": "image-text-to-text",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Ultimate-OCR-v2",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-v2-MLX/commit/37d2a9c3668d2017b3ca5340a352a2ff9ac19198",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Ultimate-OCR-v2",
@@ -1253,12 +1257,14 @@
    "id": "Lucasgitguy-co/Ultimate-OCR-4-MLX",
    "family": "Ultimate-OCR-4",
    "pipeline": "image-text-to-text",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Ultimate-OCR-4",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-MLX/commit/ffe6ea3c51cade56a10b2cfd0aef62e04a404cae",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Ultimate-OCR-4-OpenVINO",
@@ -1288,23 +1294,27 @@
    "id": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-MLX",
    "family": "Ultimate-OCR-4-Autocorrect",
    "pipeline": "image-text-to-text",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect",
    "metric": "base card's metric on a fixed subset",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-MLX/commit/28323c1fa2e40e5df8f4ad207841ff2f9aa69d3c",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO",
    "family": "Ultimate-OCR-4-Autocorrect",
    "pipeline": "image-text-to-text",
-   "status": "todo",
+   "status": "done",
    "kind": "task-variant",
    "result": null,
    "ref": "Lucasgitguy-co/Ultimate-OCR-4-Autocorrect",
    "metric": "int8 folder unscored on the card: score it like int4",
-   "source": "to run"
+   "source": "to run",
+   "card": "https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO/commit/79fc609813e4f6752d9ea1b542ac6481c7ca2c27",
+   "date": "2026-12-08"
   },
   {
    "id": "Lucasgitguy-co/Rumble-2.2",
