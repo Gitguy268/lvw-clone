@@ -24,3 +24,5 @@ results/**/*.wav
 *.parquet
 release/samples/
 bench-sweep/gh-repos.json
+/data/
+/results/parts/
