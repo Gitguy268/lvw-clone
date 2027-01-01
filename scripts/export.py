@@ -3,7 +3,7 @@
 usage: export.py --model runs/r1/best --out out/normal
 Weights + config, the standalone RE-USE Lite inference code (inference.py, NVIDIA's models/*.py unchanged, the
 pure-PyTorch Mamba), LICENSE (Apache-2.0), LICENSE-OpenMDW, NOTICE, the card (release/README.md), the eval results,
-the training record and the before/after listening samples.
+the training record, the before/after listening samples, and the v2 speaker encoders (scripts/export_encoder.py) in encoder/.
 """
 import argparse
 import json
@@ -44,7 +44,11 @@ for f in sorted((ROOT / "results").glob("*.json")):
 shutil.copyfile(Path(a.model).parent / "validation.json", out / "training/validation.json")
 shutil.copyfile(ROOT / "runs/r1/validation.json", out / "training/validation-r1.json")
 shutil.copyfile(ROOT / "PROGRESS.md", out / "training/PROGRESS.md")
-for f in ("train.py", "mect.py"):
+(out / "encoder").mkdir()
+for f in ("lvw-clone-encoder.pth", "lvw-clone-encoder-registry.json", "lvw-clone-encoder-light.pth", "lvw-clone-encoder-light-registry.json", "lvw-clone-encoder-light.gguf"):
+    shutil.copyfile(ROOT / "out/encoder" / f, out / "encoder" / f)
+shutil.copyfile(ROOT / "runs/enc3/log.json", out / "training/encoder-log.json")
+for f in ("train.py", "train_encoder.py", "encoder_data.py", "mect.py"):
     shutil.copyfile(ROOT / "lvw_clone" / f, out / "training" / f)
 if (ROOT / "release/samples").is_dir():
     shutil.copytree(ROOT / "release/samples", out / "samples", ignore=shutil.ignore_patterns("._*"))

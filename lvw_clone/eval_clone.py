@@ -27,14 +27,16 @@ LIMIT = None  # --limit: first N items only (probes)
 MODE = "embedding"  # ZONOS3 speaker_mode; generations go to gen_<mode>_<cond>/
 TAG = "r1"  # cleaner tag; its cleaned references go to ref_<cond>_<tag>/
 CONDS_RUN = CONDS
+ENCODER = {"enc": "noisy", "clean_enc": "clean"}  # noise-robust speaker encoder (v2): condition -> references it hears
 
 
 def ref_dir(es, cond):
+    cond = ENCODER.get(cond, cond)
     return es / (f"ref_{cond}_{TAG}" if cond in ("lvw", "clean_lvw") else f"ref_{cond}")
 
 
 def gen_dir(es, cond):
-    return es / (f"gen_{MODE}_{cond}_{TAG}" if cond in ("lvw", "clean_lvw") else f"gen_{MODE}_{cond}")
+    return es / (f"gen_{MODE}_{cond}_{TAG}" if cond in ("lvw", "clean_lvw", *ENCODER) else f"gen_{MODE}_{cond}")
 
 
 def items(es):
@@ -81,6 +83,23 @@ def stage_clean(es, model):
         print("cleaned", cond, flush=True)
 
 
+def stage_embed(es, model):
+    """Embeddings of the v2 encoder as .npy files, sent to the server instead of audio."""
+    import torch
+    from lvw_clone.mect import load_mect
+    mect = load_mect("cpu")
+    from safetensors.torch import load_file
+    mect.model.load_state_dict(load_file(model), strict=True)
+    for cond in ENCODER:
+        out = es / f"emb_{cond}_{TAG}"
+        out.mkdir(exist_ok=True)
+        for it in items(es):
+            x, _ = sf.read(ref_dir(es, cond) / f"{it['id']}.wav", dtype="float32")
+            with torch.no_grad():
+                np.save(out / f"{it['id']}.npy", mect(torch.from_numpy(x), SR)[0].numpy())
+        print("embedded", cond, flush=True)
+
+
 def wav_b64(path):
     import io
     x, sr = sf.read(path, dtype="float32")
@@ -97,8 +116,12 @@ def stage_tts(es, url):
             dst = out / f"{it['id']}.wav"
             if dst.exists():
                 continue
-            body = dict(text=it["text"], language="en_us", seed=1000 + k, stream=False, format="wav",
-                        speaker_mode=MODE, speaker_audio_base64=wav_b64(ref_dir(es, cond) / f"{it['id']}.wav"))
+            if cond in ENCODER:
+                blob = (es / f"emb_{cond}_{TAG}" / f"{it['id']}.npy").read_bytes()
+                voice = dict(speaker_embedding_base64=base64.b64encode(blob).decode(), speaker_embedding_name="v.npy")
+            else:
+                voice = dict(speaker_audio_base64=wav_b64(ref_dir(es, cond) / f"{it['id']}.wav"))
+            body = dict(text=it["text"], language="en_us", seed=1000 + k, stream=False, format="wav", speaker_mode=MODE, **voice)
             req = urllib.request.Request(url + "/v2/generate", json.dumps(body).encode(),
                                          {"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=600) as r:
@@ -186,6 +209,9 @@ def stage_score(es, name):
     m = {c: {k: float(np.mean(v)) for k, v in r.items()} for c, r in res.items()}
     if set(CONDS) - set(res):
         print(json.dumps(m, indent=2))
+        (ROOT / "results/parts").mkdir(parents=True, exist_ok=True)
+        for c in res:
+            (ROOT / "results/parts" / f"{name}-{c}.json").write_text(json.dumps(dict(ids=[i["id"] for i in its], empty=empty.get(c, []), **res[c])))
         return
     gate = {
         "G1_sim_gt_noisy": m["lvw"]["sim"] > m["noisy"]["sim"],
@@ -205,7 +231,7 @@ def stage_score(es, name):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["clean", "tts", "score"])
+    ap.add_argument("stage", choices=["clean", "embed", "tts", "score"])
     ap.add_argument("--set", default="libritts-musan")
     ap.add_argument("--model", default=str(ROOT / "runs/r1/best"))
     ap.add_argument("--url", default="http://127.0.0.1:1919")
@@ -217,7 +243,7 @@ def main():
     global LIMIT, CONDS_RUN, MODE, TAG
     LIMIT, CONDS_RUN, MODE, TAG = a.limit, a.conds.split(","), a.mode, a.tag
     es = ROOT / "evalset" / a.set
-    {"clean": lambda: stage_clean(es, a.model), "tts": lambda: stage_tts(es, a.url),
+    {"clean": lambda: stage_clean(es, a.model), "embed": lambda: stage_embed(es, a.model), "tts": lambda: stage_tts(es, a.url),
      "score": lambda: stage_score(es, f"{a.set}-{a.mode}-{a.tag}")}[a.stage]()
 
 
