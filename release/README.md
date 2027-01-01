@@ -85,6 +85,8 @@ An earlier gate failed. The fully trained encoder on its own scored 0.9055 on an
 
 11.3M parameters, 3,000 steps of batch 12 on an Apple M4, learning rate 1e-5, after a 400-step pilot. The release is the running mean of the weights at the last step. Speech: LibriTTS-R train.clean.360, VoiceBank and the FLEURS dev split in 15 languages. Damage: MUSAN and DEMAND noise, other voices, measured and simulated rooms, band limits and clipping.
 
+Two further runs on an A100 added a contrastive loss to keep voices apart. On 147 development samples they scored up to 0.006 higher in similarity and made 0.6 to 2.3 points more word errors, so they were not released (`evaluation/cloud-encoders.json`).
+
 ## Version 1: the cleaner
 
 Version 1 pairs a small speech cleaner with Zyphra's ZONOS3-Mini voice cloning. The cleaner is a fine-tune of [RE-USE-Lite-Inworld](https://huggingface.co/Lucasgitguy-co/RE-USE-Lite-Inworld) (4 SEMamba blocks, 2,382,659 parameters), trained to keep the voice in a noisy sample intact for ZONOS3-Mini's speaker encoder, not only to remove the noise. ZONOS3-Mini itself is unchanged.

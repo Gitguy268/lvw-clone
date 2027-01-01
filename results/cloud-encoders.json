@@ -1,0 +1,132 @@
+{
+ "clips": 147,
+ "speakers": 51,
+ "means": {
+  "old-noisy": {
+   "sim": 0.9057,
+   "wer": 0.0645,
+   "dnsmos": 2.6897,
+   "empty": 0
+  },
+  "old-reuse": {
+   "sim": 0.9258,
+   "wer": 0.0436,
+   "dnsmos": 3.1954,
+   "empty": 1
+  },
+  "old-clean": {
+   "sim": 0.9464,
+   "wer": 0.0383,
+   "dnsmos": 3.2905,
+   "empty": 2
+  },
+  "new-noisy": {
+   "sim": 0.9195,
+   "wer": 0.0436,
+   "dnsmos": 3.2686,
+   "empty": 2
+  },
+  "new-noisy@4a": {
+   "sim": 0.9263,
+   "wer": 0.0939,
+   "dnsmos": 3.2366,
+   "empty": 1
+  },
+  "new-noisy@4b": {
+   "sim": 0.9293,
+   "wer": 0.1112,
+   "dnsmos": 3.1497,
+   "empty": 0
+  },
+  "half-noisy": {
+   "sim": 0.9212,
+   "wer": 0.041,
+   "dnsmos": 3.0648,
+   "empty": 1
+  },
+  "half-noisy@4a": {
+   "sim": 0.924,
+   "wer": 0.0516,
+   "dnsmos": 3.0631,
+   "empty": 0
+  },
+  "half-noisy@4b": {
+   "sim": 0.9268,
+   "wer": 0.0539,
+   "dnsmos": 2.9994,
+   "empty": 0
+  },
+  "fuse-old": {
+   "sim": 0.9279,
+   "wer": 0.0426,
+   "dnsmos": 3.2475,
+   "empty": 2
+  },
+  "fuse-old@4a": {
+   "sim": 0.9312,
+   "wer": 0.0487,
+   "dnsmos": 3.2337,
+   "empty": 0
+  },
+  "fuse-old@4b": {
+   "sim": 0.9308,
+   "wer": 0.0653,
+   "dnsmos": 3.1975,
+   "empty": 1
+  }
+ },
+ "against_enc3": {
+  "half-noisy@4a": {
+   "sim": [
+    0.0028,
+    -0.0016,
+    0.0079
+   ],
+   "wer": [
+    0.0107,
+    -0.0001,
+    0.022
+   ],
+   "wins": false
+  },
+  "half-noisy@4b": {
+   "sim": [
+    0.0056,
+    0.0014,
+    0.0109
+   ],
+   "wer": [
+    0.0129,
+    0.0004,
+    0.0271
+   ],
+   "wins": false
+  },
+  "fuse-old@4a": {
+   "sim": [
+    0.0033,
+    -0.0028,
+    0.0114
+   ],
+   "wer": [
+    0.0061,
+    -0.0053,
+    0.0199
+   ],
+   "wins": false
+  },
+  "fuse-old@4b": {
+   "sim": [
+    0.0029,
+    -0.0053,
+    0.0116
+   ],
+   "wer": [
+    0.0227,
+    0.0072,
+    0.0411
+   ],
+   "wins": false
+  }
+ }
+}

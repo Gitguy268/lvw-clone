@@ -11,6 +11,7 @@ import argparse
 import base64
 import io
 import json
+import urllib.error
 import urllib.request
 
 import numpy as np
@@ -22,6 +23,15 @@ from scipy import signal
 from .eval_clone import ROOT, SR, wer
 
 DEV = "mps" if torch.backends.mps.is_available() else "cuda"
+
+
+def _empty():
+    buf = io.BytesIO()
+    sf.write(buf, np.zeros(0, np.float32), 44100, format="WAV", subtype="PCM_16")
+    return buf.getvalue()
+
+
+EMPTY = _empty()  # scored as a complete failure
 
 
 def fuse(*e):
@@ -76,8 +86,17 @@ def tts(es, items, conds, seeds):
         body = dict(text=items[k]["text"], language="en_us", seed=20000 + 1000 * s + k, stream=False, format="wav", speaker_mode="embedding",
                     speaker_embedding_base64=base64.b64encode(buf.getvalue()).decode(), speaker_embedding_name="v.npy")
         req = urllib.request.Request("http://127.0.0.1:1919/v2/generate", json.dumps(body).encode(), {"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=600) as r:
-            dst.with_suffix(".tmp").write_bytes(r.read())
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=600) as r:
+                    wav = r.read()
+                break
+            except urllib.error.HTTPError as err:  # the C++ server answers 500 where the MLX server returns an empty clip
+                print("server error", err.code, c, s, items[k]["id"], "attempt", attempt + 1, flush=True)
+                if err.code != 500:
+                    raise
+                wav = EMPTY
+        dst.with_suffix(".tmp").write_bytes(wav)
         dst.with_suffix(".tmp").rename(dst)
 
     jobs = []

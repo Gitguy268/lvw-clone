@@ -146,3 +146,11 @@ Choice between them and v2 on dev-room and libritts-other only; a winner needs a
 
 GATE 3 PASSED 2027-01-01 for both versions, F1-F4 and L1-L3, with the same verdict from the all-Modal scores (results/gate3.json, gate3-cloud.json; 32 speakers,
 not 33 as written above). FULL is called "robust" and LIGHT "light" in the release. Both are published. evalset/gate-other is used up.
+
+Published 2027-01-01: HF Lucasgitguy-co/LvW-Clone (encoder/), GitHub PR #3. Checked on a clean Modal machine from the live files: the robust and light voices equal the
+gate's (cosine 0.99998 or higher), and all 6 clones say the right words.
+
+Cloud encoders: NONE WINS, enc3 stays (results/cloud-encoders.json, 147 clips, 3 clones, all cloned and scored on Modal). Against enc3, similarity and WER:
+LIGHT enc4a +0.0028 (-0.0016..0.0079) / +1.1 points, enc4b +0.0056 (0.0014..0.0109) / +1.3; FULL enc4a +0.0033 (-0.0028..0.0114) / +0.6, enc4b +0.0029
+(-0.0053..0.0116) / +2.3. The rule allowed at most +0.3. The contrastive loss keeps voices apart but costs intelligibility.
+The C++ server answers 500 for some voice and seed pairs, every time. These count as failed clones, like the empty clips of the MLX server.
